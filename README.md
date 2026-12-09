@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A5865F2%2C100%3A8B5CF6&height=220&section=header&text=Claude%20Agent%20Workflow%20Template&fontSize=38&fontColor=ffffff&animation=fadeIn" alt="Claude Agent Workflow Template — approval-first AI workflows for your codebase">
-
-<h1>Claude Agent Workflow Template</h1>
+<h1>
+  <img src="assets/banner.svg" width="100%" alt="Claude Agent Workflow Template: Request, Plan, Review plan, You approve, Execute, Test and Review. No edits before approval.">
+</h1>
 
 <p><strong>An approval-first Claude Code workflow you can add to an existing repository.</strong></p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1200&color=5865F2&center=true&vCenter=true&width=620&lines=Plan+before+you+change+code;Test+what+you+build;Keep+project+knowledge+close;Use+the+workflow+in+your+own+repo" alt="Rotating taglines: Plan before you change code; Test what you build; Keep project knowledge close; Use the workflow in your own repo">
+<p>Plan before you change code · Test what you build · Keep project knowledge close</p>
 
 <p>
   <a href="https://github.com/AbhijeetMaske/claude-agent-workflow-template/stargazers"><img src="https://img.shields.io/github/stars/AbhijeetMaske/claude-agent-workflow-template?style=social" alt="GitHub stars"></a>
@@ -34,14 +34,9 @@
   <a href="#contributing">Contributing</a>
 </p>
 
-<p>
-  <a href="https://github.com/AbhijeetMaske/claude-agent-workflow-template/stargazers">⭐ Star</a> ·
-  <a href="https://github.com/AbhijeetMaske/claude-agent-workflow-template/fork">🍴 Fork</a>
-</p>
-
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0%3A5865F2%2C100%3A8B5CF6&height=2&section=header" width="100%" alt="">
+---
 
 ## Why this project?
 
@@ -49,26 +44,37 @@ AI coding sessions can jump straight from a request to edits without first provi
 
 ## Features
 
-| | Capability | Benefit |
-|---|---|---|
-| 🧭 | Request routing | Directs quick questions, engineering work, research, and playbook tasks to the appropriate workflow. |
-| 🛑 | Approval before edits | Requires a clear user-approved plan before the engineering workflow changes files. |
-| 🧠 | Specialized agents | Separates analysis, planning, implementation, testing, review, and documentation responsibilities. |
-| 🧰 | Claude Code hooks | Adds session context, reminders, tool guards, post-edit commands, and a README-change reminder. |
-| 📚 | Skills and playbooks | Reuses methods for research, writing, design, content, product, and growth work. |
-| 🗂️ | Project memory | Loads verified, lasting project notes into new sessions. |
-| 🖥️ | Headless runner | Routes requests, saves read-only plans, and runs an approved plan through `claude -p`. |
-| ♻️ | Conservative installer | Keeps existing files by default and merges hook settings and `.gitignore` entries. |
+| Capability | Benefit |
+|---|---|
+| **Request routing** | Directs quick questions, engineering work, research, and playbook tasks to the appropriate workflow. |
+| **Approval before edits** | Requires a clear user-approved plan before the engineering workflow changes files. |
+| **Specialized agents** | Separates analysis, planning, implementation, testing, review, and documentation responsibilities. |
+| **Claude Code hooks** | Adds session context, reminders, tool guards, post-edit commands, and a README-change reminder. |
+| **Skills and playbooks** | Reuses methods for research, writing, design, content, product, and growth work. |
+| **Project memory** | Loads verified, lasting project notes into new sessions. |
+| **Headless runner** | Routes requests, saves read-only plans, and runs an approved plan through `claude -p`. |
+| **Conservative installer** | Keeps existing files by default and merges hook settings and `.gitignore` entries. |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0%3A5865F2%2C100%3A8B5CF6&height=2&section=header" width="100%" alt="">
+---
 
 ## Demo
 
-<!-- TODO: Replace this placeholder with a real installation/workflow screenshot or short GIF. Capture install.js adding the template, then a request moving through plan approval and validation. -->
+A typical session, from install to an approved change:
 
-<div align="center">
-  <img src="https://placehold.co/1200x500/111827/F9FAFB?text=TODO%3A+Add+a+Claude+workflow+demo" alt="Placeholder for a screenshot or GIF showing template installation and an approval-first Claude Code workflow" width="100%">
-</div>
+```text
+$ node claude-starter/install.js ../my-project   # add the template
+$ cd ../my-project && claude                      # open Claude Code
+
+> /setup-project                                  # fill in config and area rules
+> /workflow Add CSV export to reports
+  Router   -> engineering lane
+  Think    -> traces the request through the code
+  Plan     -> proposes scope, files, and tests
+  You      -> approve (or request changes)         # no edits before this point
+  Execute  -> applies the approved plan
+  Test     -> runs checks; Review -> independent pass
+  Docs     -> updates READMEs and reports completion
+```
 
 ## Tech Stack
 
@@ -294,14 +300,14 @@ This project is licensed under the [MIT License](LICENSE).
 
 For questions and bug reports, use the [GitHub Issues page](https://github.com/AbhijeetMaske/claude-agent-workflow-template/issues).
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0%3A5865F2%2C100%3A8B5CF6&height=2&section=header" width="100%" alt="">
+---
 
 <div align="center">
 
-<h2>If this project helped you, give it a ⭐ and fork it to build your own version!</h2>
+<h2>If this project helped you, star it and fork it to build your own version.</h2>
 
-<a href="https://github.com/AbhijeetMaske/claude-agent-workflow-template/stargazers"><img src="https://img.shields.io/badge/⭐_Star_this_repo-GitHub-5865F2?style=for-the-badge" alt="Star this repository on GitHub"></a>
-<a href="https://github.com/AbhijeetMaske/claude-agent-workflow-template/fork"><img src="https://img.shields.io/badge/🍴_Fork_this_repo-GitHub-8B5CF6?style=for-the-badge" alt="Fork this repository on GitHub"></a>
+<a href="https://github.com/AbhijeetMaske/claude-agent-workflow-template/stargazers"><img src="https://img.shields.io/badge/Star_this_repo-GitHub-5865F2?style=for-the-badge" alt="Star this repository on GitHub"></a>
+<a href="https://github.com/AbhijeetMaske/claude-agent-workflow-template/fork"><img src="https://img.shields.io/badge/Fork_this_repo-GitHub-8B5CF6?style=for-the-badge" alt="Fork this repository on GitHub"></a>
 
 ### Star History
 
@@ -311,8 +317,8 @@ For questions and bug reports, use the [GitHub Issues page](https://github.com/A
 
 ### Contributors
 
-<a href="https://github.com/AbhijeetMaske/claude-agent-workflow-template/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=AbhijeetMaske/claude-agent-workflow-template" alt="Contributors to claude-agent-workflow-template">
-</a>
+<a href="https://github.com/AbhijeetMaske" title="AbhijeetMaske"><img src="https://github.com/AbhijeetMaske.png?size=96" width="48" height="48" alt="AbhijeetMaske" style="border-radius:50%"></a>
+
+<a href="https://github.com/AbhijeetMaske/claude-agent-workflow-template/graphs/contributors">View all contributors</a>
 
 </div>
