@@ -19,11 +19,11 @@
   <img src="https://img.shields.io/github/languages/top/AbhijeetMaske/claude-agent-workflow-template" alt="Top programming language">
   <img src="https://img.shields.io/badge/JavaScript-Node.js-339933?logo=node.js&logoColor=white" alt="JavaScript and Node.js">
   <img src="https://img.shields.io/badge/Claude_Code-workflow_template-D97757" alt="Claude Code workflow template">
-  <img src="https://img.shields.io/badge/License-not_declared-lightgrey" alt="No license file found">
+  <img src="https://img.shields.io/github/license/AbhijeetMaske/claude-agent-workflow-template?color=blue" alt="MIT License">
   <img src="https://img.shields.io/badge/Version-not_configured-lightgrey" alt="No version metadata found">
 </p>
 
-<!-- No CI, release, or license badge is shown because those are not configured in this repository. -->
+<!-- No CI or release badge is shown because those are not configured in this repository. -->
 
 <p>
   <a href="#features">Features</a> ·
@@ -270,7 +270,6 @@ Replace the example build path with the exact plan file you reviewed. On bash-co
 
 - [ ] Add automated tests for installer behavior and hook safeguards.
 - [ ] Add a CI workflow to run syntax checks and installer smoke tests.
-- [ ] Choose and add an open-source license.
 - [ ] Add contribution guidance and issue templates.
 - [ ] Publish a verified demo image and project contact/support link.
 
@@ -289,9 +288,9 @@ There is no `CONTRIBUTING.md`, automated test suite, or CI workflow in the inspe
 
 ## License and Contact
 
-No license file or maintainer contact details were present in the inspected workspace. Until a license is added, do not assume the code is available for reuse under an open-source license.
+This project is licensed under the [MIT License](LICENSE).
 
-<!-- TODO: Add the chosen LICENSE file, maintainer/contact information, and verified GitHub issue URL. -->
+<!-- TODO: Add maintainer contact details. -->
 
 For questions and bug reports, use the [GitHub Issues page](https://github.com/AbhijeetMaske/claude-agent-workflow-template/issues).
 
