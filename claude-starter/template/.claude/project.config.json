@@ -1,0 +1,14 @@
+{
+  "projectName": "My Project",
+  "areas": [],
+  "ignoredPaths": "",
+  "readmeGuard": true,
+  "reminder": null,
+  "memoryFile": "memory/MEMORY.md",
+  "memoryLines": 100,
+  "migrationDirs": [],
+  "protectedPaths": [],
+  "blockCommands": [],
+  "postEdit": [],
+  "runAllowedTools": ["Read", "Edit", "Write", "Grep", "Glob", "Bash(git status:*)", "Bash(git diff:*)", "Bash(ls:*)"]
+}
